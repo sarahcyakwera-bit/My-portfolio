@@ -1,0 +1,272 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #c8d8e4;
+    color: #2b6777;
+    line-height: 1.6;
+}
+
+.hero {
+    background: #2b6777;
+    color: #c8d8e4;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.hero-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.profile-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 6px solid #c8d8e4;
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+
+.hero h1 {
+    font-size: 2.6rem;
+}
+
+.hero h1 span {
+    color: #ffffff;
+}
+
+.hero h2 {
+    margin-top: 10px;
+    font-weight: 400;
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.about_me {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.about_me h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #2b6777;
+    font-size: 2rem;
+}
+
+.about_me_text p {
+    margin-bottom: 18px;
+    font-size: 1.05rem;
+}
+
+.tech {
+    background: #ffffff;
+    padding: 60px 20px;
+}
+
+.tech h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #2b6777;
+    font-size: 2rem;
+}
+
+.tech_list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    max-width: 850px;
+    margin: auto;
+    list-style: none;
+}
+
+.tech_list li {
+    background: #2b6777;
+    color: #c8d8e4;
+    padding: 18px;
+    text-align: center;
+    border-radius: 12px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.tech_list li:hover {
+    background: #c8d8e4;
+    color: #2b6777;
+    transform: translateY(-6px);
+}
+
+.projects {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.projects h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #2b6777;
+    font-size: 2rem;
+}
+
+.project1, .project2, .project3 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 35px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(43, 103, 119, 0.15);
+    transition: 0.3s ease;
+}
+
+.project1:hover, .project2:hover, .project3:hover {
+    transform: translateY(-5px);
+}
+
+.projects_des {
+    flex: 1;
+}
+
+.projects_des a {
+    display: inline-block;
+    margin-top: 12px;
+    text-decoration: none;
+    color: #c8d8e4;
+    background: #2b6777;
+    padding: 9px 18px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.projects_des a:hover {
+    background: #c8d8e4;
+    color: #2b6777;
+}
+
+#marks-container {
+    text-align: center;
+    margin-top: 25px;
+}
+
+input[type="number"] {
+    padding: 12px;
+    width: 260px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #2b6777;
+    outline: none;
+}
+
+input[type="number"]:focus {
+    border-color: #2b6777;
+}
+
+button {
+    padding: 11px 22px;
+    margin: 12px 6px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.add-btn {
+    background: #c8d8e4;
+    color: #2b6777;
+}
+
+.calc-btn {
+    background: #2b6777;
+    color: #c8d8e4;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.result {
+    margin-top: 18px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #2b6777;
+}
+
+.error {
+    color: #2b6777;
+    margin-top: 10px;
+}
+
+.contacts {
+    background: #2b6777;
+    color: #c8d8e4;
+    padding: 50px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.form input,
+.form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: none;
+}
+
+.form textarea {
+    min-height: 100px;
+}
+
+.form button {
+    background: #c8d8e4;
+    color: #2b6777;
+}
+
+.cont a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.cv {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.cv a {
+    text-decoration: none;
+    background: #2b6777;
+    color: #c8d8e4;
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.cv a:hover {
+    background: #c8d8e4;
+    color: #2b6777;
+}
+
+div:last-of-type {
+    text-align: center;
+    padding: 18px;
+    background: #c8d8e4;
+    color: #2b6777;
+}
